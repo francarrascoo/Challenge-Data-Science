@@ -43,4 +43,5 @@ Este proyecto analiza la **evasión de clientes (churn)** en TelecomX con el fin
 ## 🚀 Tecnologías
 - Python, Pandas, NumPy, Seaborn, Matplotlib  
 
-✍️ **Autor:** *Francisca Carrasco Lozano* · 📅 **2025**
+✍️ **Autora:** *Francisca Carrasco Lozano* · 
+📅 **2025**
